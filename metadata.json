@@ -1,0 +1,6 @@
+{
+  "name": "Formula 1 Championship Analytics",
+  "description": "Interactive Formula 1 historical championship analytics dashboard for driver performance, constructor trends, circuit statistics, and CSV data exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
